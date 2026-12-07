@@ -1,46 +1,47 @@
 # Hi there, I'm Tsuriel Vizel 👋
 
-🎓 **M.Sc. Student in Mechatronics Engineering** – Ben-Gurion University of the Negev  
-🎓 **B.Sc. in Electrical and Computer Engineering** – Technion – Israel Institute of Technology *(Dean's List)*  
+🎓 **M.Sc. Student in Mechatronics Engineering** – Ben-Gurion University of the Negev (2026 – Present)  
+🎓 **B.Sc. in Electrical Engineering** – Technion – Israel Institute of Technology, Viterbi Faculty of ECE *(GPA: 82.2 | Dean's List)*  
+💼 **Field Application Engineer (FAE) Student** – Teradyne *(C++ Profiling, Python Hardware-Control GUIs, AI-Driven IG-XL Test Automation)*
 
 📍 Central District, Israel &nbsp;|&nbsp; 🔗 [LinkedIn](https://www.linkedin.com/in/tsuriel-vizel-5ba7796a) &nbsp;|&nbsp; 📧 [vizelts@post.bgu.ac.il](mailto:vizelts@post.bgu.ac.il)
 
 ---
 
 ### 🔬 About Me & Engineering Focus
-I am currently pursuing my Master's degree in Mechatronics Engineering at BGU, following my B.Sc. from the Technion. My work focuses on the synergy between **autonomous robotics, control systems, and applied AI/ML**:
-- **Autonomous Navigation & Robust Robotics:** Anomaly detection, kinematics-based temporal anomaly filtering, and navigation under adversarial signal spoofing.
-- **Control & Mechatronics:** Optimal control, dynamic modeling, state estimation, and sensor integration.
-- **Computer Vision & Signal Processing:** Feature extraction, video processing, dynamic camera calibration, and OCR.
-- **Applied LLMs & NLP:** Quantitative benchmarking, LLM-as-a-judge evaluation frameworks, and structured information extraction from complex texts.
+I am pursuing my M.Sc. in Mechatronics Engineering at BGU following my B.Sc. in Electrical Engineering from the Technion. My work bridges **autonomous systems, robotics, control, applied AI/Computer Vision, and hardware-software integration**:
+- **Autonomous Navigation & Robust Robotics:** Resilient sensor-based navigation under adversarial signal spoofing, kinematics-based temporal anomaly filtering, and coordinate-free FSM control laws.
+- **AI, Deep Learning & Computer Vision:** PyTorch vision & OCR pipelines (CNNs, BiLSTM, Transformers), YOLOv8/Ultralytics, OpenCV, and quantitative LLM evaluation benchmarks.
+- **Hardware-Software Integration & ATE:** C++ runtime profiling instrumentation, closed-loop thermal control GUIs in Python, Teradyne IG-XL test automation (Python/C#), and real-time FPGA design (SystemVerilog, Intel Quartus).
+- **Algorithms, DSP & Control Systems:** Optimal control, PID & state-space modeling (MATLAB/Simulink), signal/image processing, and numerical optimization.
 
 ---
 
 ### 🚀 Flagship Projects
 
-* **[Resilient I-Bug Navigation](https://github.com/Tsurielvizel/resilient-ibug-spoofing)**  
-  Minimalist intensity-based bug navigation under intermittent signal spoofing. Introduces a kinematics-based temporal anomaly filter based on radial Lipschitz bounds. Empirically validated across 1,000,000 paired simulation runs in Julia. *(Supervised by Dr. Andrey Zhitnikov, Technion)*.
+* **[Resilient I-Bug Navigation under Signal Spoofing](https://github.com/Tsurielvizel/resilient-ibug-spoofing)** *(Presented at CSCML PhD Session, Dec 2026 | Grade: 100)*  
+  Minimalist intensity-based bug navigation in GPS-denied environments under intermittent adversarial signal spoofing. Introduces a kinematics-based temporal anomaly filter using radial Lipschitz bounds, validated across 1,000,000 paired simulation runs in Julia. *(Supervised by Dr. Andrey Zhitnikov, Technion)*.
 
-* **[NLP Benchmarks for Complex Texts](https://github.com/Tsurielvizel/NLP_Benchs_for_LLM)**  
-  Automated LLM-as-a-Judge benchmarking framework evaluating leading LLMs (Claude 3.5/3.7, Gemini 3 Pro) on complex, multi-tiered classical legal and traditional texts. Quantifies category and chain-of-transmission precision and recall.
+* **[LLM Evaluation & Argument Mining Benchmark (`NLP_Benchs_for_LLM`)](https://github.com/Tsurielvizel/NLP_Benchs_for_LLM)** *(B.Sc. Capstone | Grade: 97)*  
+  Asynchronous Python benchmarking pipeline (`asyncio`, `dataclasses`, REST APIs) evaluating leading LLMs (Gemini, Claude) against human experts on dense Hebrew legal/classical texts, with statistical evaluation and reliability reports (NumPy, Pandas, Scikit-learn).
 
-* **[Whiteboard Lecture Extraction](https://github.com/Tsurielvizel/optimal-control-whiteboard)**  
-  End-to-end computer vision pipeline (YOLOv8-seg, OpenCV, temporal motion blur filtering) to automatically extract, restore, and summarize whiteboard lectures for Optimal Control courses.
+* **[DeepVocalize: Hebrew OCR & Diacritization](https://github.com/Tsurielvizel/DeepVocalize)** *(Deep Learning Lab | Grade: 98)*  
+  End-to-end PyTorch computer vision and sequence-modeling pipeline for Hebrew OCR and automatic diacritization (Nikud), achieving 93% accuracy using CRNN (ResNet + BiLSTM) and BiLSTM architectures trained on ~10,000 synthetic image-text samples.
 
-* **[Alex Kidd FPGA Arcade Recreation](https://github.com/Tsurielvizel/Alex-Kidd)**  
-  Hardware implementation and recreation of the classic arcade game on an FPGA using Quartus and HDL *(Technion EE Lab Project)*.
+* **[Real-Time 'Alex Kidd' Platformer on FPGA](https://github.com/Tsurielvizel/Alex-Kidd)** *(Digital Systems & Hardware Lab | Grade: 93)*  
+  Deterministic real-time hardware recreation of the classic arcade game on an FPGA board in SystemVerilog using Intel Quartus and ModelSim, featuring FSM game controllers, VGA video generation, sprite rendering, and collision detection.
 
-* **[DeepVocalize](https://github.com/Tsurielvizel/DeepVocalize)**  
-  End-to-end deep learning pipeline for Hebrew OCR and diacritization using CRNN (ResNet + BiLSTM) and BiLSTM sequence modeling.
+* **[Whiteboard Lecture Extraction Pipeline](https://github.com/Tsurielvizel/optimal-control-whiteboard)**  
+  Automated computer vision pipeline (YOLOv8-seg, OpenCV, temporal motion blur filtering) to extract, restore, and summarize academic whiteboard lectures.
 
 ---
 
-### 🛠️ Technical Stack & Skills
+### 🛠️ Technical Stack
 
-- **Languages:** Python (Advanced), Julia, C, C++, Java, MATLAB, SystemVerilog
-- **Robotics & Control:** Optimal Control, MATLAB / Simulink, GLMakie, LTspice, Quartus
-- **AI & Data Science:** PyTorch, OpenCV, YOLOv8, NumPy, SciPy, Pandas, Matplotlib, Seaborn
-- **Development & Environments:** Git / GitHub, Linux, Windows
+- **Programming & Software:** Python (Asyncio, OOP, GUI), C++, C, C#, Julia, MATLAB & Simulink, SystemVerilog, Git & Linux
+- **AI & Computer Vision:** PyTorch, Ultralytics (YOLO), OpenCV, Torchvision, CNNs & Vision Transformers, LLM Benchmarking & NLP, Scikit-learn
+- **Hardware, ATE & FPGA:** Teradyne IG-XL & ATE Validation, Hardware-Software Integration, Thermal Control & Profiling, Intel Quartus, ModelSim, LTspice
+- **Algorithms, DSP & Control:** Autonomous Navigation, DSP (FFT, Filtering), Image Processing, Control Systems (PID, State-Space), NumPy, SciPy, Pandas
 
 ---
 📫 **Connect:** [LinkedIn](https://www.linkedin.com/in/tsuriel-vizel-5ba7796a) &nbsp;|&nbsp; [vizelts@post.bgu.ac.il](mailto:vizelts@post.bgu.ac.il) &nbsp;|&nbsp; [tsurielvizel@campus.technion.ac.il](mailto:tsurielvizel@campus.technion.ac.il)
