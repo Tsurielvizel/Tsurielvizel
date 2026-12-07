@@ -31,9 +31,6 @@ I am pursuing my M.Sc. in Mechatronics Engineering at BGU following my B.Sc. in 
 * **[Real-Time 'Alex Kidd' Platformer on FPGA](https://github.com/Tsurielvizel/Alex-Kidd)** *(Digital Systems & Hardware Lab | Grade: 93)*  
   Deterministic real-time hardware recreation of the classic arcade game on an FPGA board in SystemVerilog using Intel Quartus and ModelSim, featuring FSM game controllers, VGA video generation, sprite rendering, and collision detection.
 
-* **[Whiteboard Lecture Extraction Pipeline](https://github.com/Tsurielvizel/optimal-control-whiteboard)**  
-  Automated computer vision pipeline (YOLOv8-seg, OpenCV, temporal motion blur filtering) to extract, restore, and summarize academic whiteboard lectures.
-
 ---
 
 ### 🛠️ Technical Stack
